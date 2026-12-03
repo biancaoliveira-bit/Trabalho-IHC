@@ -35,7 +35,7 @@
   <li><a href="TP3/Desing-Interface/3-Icones-ilustrações.md">3. Ícones e Ilustrações</a></li>
   <li><a href="TP3/Desing-Interface/4-Desing-final.md">4. Design Final (Telas e Fluxos)</a></li>
   <li><a href="TP3/Desing-Interface/5-Microinterações.md">5. Microinterações</a></li>
-  <li><a href="TP3/Desing-Interface/6-Heurísticas-UX.md">6. Heurísticas de Nielsen, Comunicabilidade e Acessibilidade</a></li>
+  <li><a href="TP3/Desing-Interface/6-Heurísticas-UX.md">6. Heurísticas de Nielsen e UX</a></li>
 </ul>
 
 <hr>
