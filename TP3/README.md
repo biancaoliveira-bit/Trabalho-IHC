@@ -15,6 +15,17 @@
   </p>
 </div>
 
+## 👥 Integrantes do grupo
+
+| Integrante | Papel na Equipe |
+| :--- | :--- |
+| *Bianca Souza* | *Membro* |
+| *João Monteiro* | *Membro* |
+| *João ALves* | *Membro* |
+| *Hisabelly Alfaia* | *Membro* |
+| *Manuely Simões* | *Membro* |
+| *Vanessa Pereira* | *Membro* |
+
 <hr>
 
 <h2>📑 Sumário de Navegação</h2>
