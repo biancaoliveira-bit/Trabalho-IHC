@@ -9,31 +9,31 @@ Análise das **Heurísticas de Nielsen** aplicadas às telas do protótipo **Bel
 
 * **Heurística 1 – Visibilidade do status do sistema:**
   * **Onde:** Telas de Onboarding, Cadastro de Fornecedor, Resumo do Evento, Orçamento, Conversas, Chat (`Kelly Confeitaria`) e Checklist.
-  * **Como se manifesta:** O sistema informa continuamente ao usuário o estado atual do fluxo e dos dados por meio dos 4 pontos de progresso no onboarding, contador de caracteres (`0/200`) na descrição do fornecedor, gráfico circular de conclusão (`75% Concluído`), barra de comprometimento financeiro (`84%`), indicador de presença online (`• Online`) e disponibilidade confirmada (`✓ Disponibilidade confirmada`) nos fornecedores, além da contagem de itens pendentes (`7 pendentes`) no checklist.
+  * **Como se manifesta:** Acompanha o ritmo de quem usa com carinho e clareza — mostrando os 4 pontinhos de avanço no onboarding, a contagem leve de caracteres (`0/200`) na descrição do fornecedor, o círculo de progresso (`75% Concluído`), a barra do orçamento (`84%`), o sinal discreto de presença online (`• Online`), a disponibilidade confirmada dos fornecedores e os itens pendentes no checklist (`7 pendentes`).
 
 * **Heurística 2 – Correspondência entre o sistema e o mundo real:**
   * **Onde:** Telas de Cadastro (Cliente/Fornecedor), Início, Dados do Evento, Chat e Checklist.
-  * **Como se manifesta:** Emprega linguagem natural e contextualizada ao planejamento de festas e à realidade local (*"Planeje sua festa em Itacoatiara em um só lugar"*, *"Vamos celebrar?"*), diálogos cotidianos no chat de negociação, agrupamento cronológico no checklist (*1 Semana Antes*, *1 Dia Antes*, *No Dia da Festa*) e formatos familiares de telefone `(92) 99999-9999`, e-mail, data, horário e moeda (`R$`).
+  * **Como se manifesta:** Conversa no mesmo tom de quem está organizando uma celebração em Itacoatiara (*"Planeje sua festa em Itacoatiara em um só lugar"*, *"Vamos celebrar?"*), com trocas naturais no chat, etapas organizadas pelo tempo (*1 Semana Antes*, *1 Dia Antes*, *No Dia da Festa*) e formatos familiares de telefone `(92) 99999-9999`, e-mail, data, horário e valor em `R$`.
 
 * **Heurística 3 – Controle e liberdade do usuário:**
   * **Onde:** Telas de Onboarding, Login/Cadastro, Acessibilidade, Edição de Evento e Chat de Orçamento.
-  * **Como se manifesta:** Permite avançar, voltar ou cancelar fluxos com botões como *"Pular"*, *"Anterior"*, *"Próximo"*, *"Cancelar"* e retorno (`←`) no cabeçalho, além de opções para exibir/ocultar senha, restaurar configurações padrão e decidir diretamente no chat entre *"Negociar"* ou *"Aceitar"* uma proposta de orçamento.
+  * **Como se manifesta:** Deixa tudo no tempo da pessoa, permitindo ir, voltar ou sair com calma por meio de *"Pular"*, *"Anterior"*, *"Próximo"*, *"Cancelar"* e da setinha de retorno (`←`) no topo — além de mostrar ou esconder a senha, restaurar o padrão das configurações e escolher sem pressa entre *"Negociar"* ou *"Aceitar"* uma proposta.
 
 * **Heurística 4 – Consistência e padrões:**
   * **Onde:** Todas as telas dos fluxos de Cliente e Fornecedor.
-  * **Como se manifesta:** Mantém a mesma paleta em tons de roxo, fundos claros, cartões arredondados, cabeçalho com título e botão de voltar (`←`), hierarquia de botões e barra de navegação inferior fixa nas telas principais.
+  * **Como se manifesta:** Mantém um abraço visual contínuo entre as telas, com a mesma paleta roxa suave, fundos claros, cartões arredondados, cabeçalho com retorno (`←`), botões bem definidos e barra inferior fixa nas telas principais.
 
 * **Heurística 5 – Prevenção de erros:**
   * **Onde:** Telas de Cadastro de Fornecedor, Exclusão de Evento e Fluxo de Orçamento.
-  * **Como se manifesta:** Informa requisitos prévios nos campos (como tamanho de senha e formato/limite de imagem), apresenta o status de disponibilidade e contratação dos fornecedores (*Contratado*, *Em Cotação*) antes de novas escolhas e exibe um modal de confirmação com alerta antes de excluir permanentemente um evento.
+  * **Como se manifesta:** Ajuda a evitar tropeços antes que aconteçam, deixando visíveis os requisitos dos campos (como tamanho da senha e formato/tamanho da foto), mostrando o status atual dos fornecedores (*Contratado*, *Em Cotação*) e pedindo um cuidado extra num modal com aviso antes de excluir um evento de vez.
 
 * **Heurística 6 – Reconhecimento em vez de memorização:**
   * **Onde:** Telas Início, Criar Evento, Gerenciar Evento, Meus Fornecedores e Decoração.
-  * **Como se manifesta:** Em vez de exigir que o usuário lembre ou digite tudo do zero, exibe categorias, tipos de evento, fornecedores, prazos e referências visuais de decoração (*Arco de Balões*, *Mesa do Bolo*, *Luzes Varal*, *Arranjos*) com ícones e rótulos claros, destacando a seleção ativa.
+  * **Como se manifesta:** Poupa a memória de quem planeja, reunindo categorias, tipos de evento, fornecedores, prazos e referências visuais de decoração (*Arco de Balões*, *Mesa do Bolo*, *Luzes Varal*, *Arranjos*) com ícones, nomes legíveis e destaque suave na escolha atual.
 
 * **Heurística 7 – Flexibilidade e eficiência de uso:**
   * **Onde:** Telas Início, Convidados, Tarefas, Meus Fornecedores, Conversas e Checklist.
-  * **Como se manifesta:** Oferece busca por nome, filtros rápidos em abas (*Todos, Confirmados, Pendentes, Recusados*; *Pendentes, Concluídas*), ação de *"Comparar Orçamentos"* e botões de ação direta (`+ Criar Evento`, `+ Adicionar Convidado`, `+ Registrar Despesa`, `+ Nova Tarefa`, `Nova Conversa`, `+ Buscar Fornecedor`, `+ Adicionar Item`, `+ Adicionar Referências`).
+  * **Como se manifesta:** Facilita o dia a dia com busca por nome, abas de filtro (*Todos, Confirmados, Pendentes, Recusados*; *Pendentes, Concluídas*), comparação de orçamentos e atalhos simples (`+ Criar Evento`, `+ Adicionar Convidado`, `+ Registrar Despesa`, `+ Nova Tarefa`, `Nova Conversa`, `+ Buscar Fornecedor`, `+ Adicionar Item`, `+ Adicionar Referências`).
 
 * **Heurística 8 – Estética e design minimalista:**
   * **Onde:** Todas as telas (especialmente Onboarding, Cards de Fornecedores, Conversas e Resumo do Evento).
